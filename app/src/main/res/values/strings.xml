@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">Mobilt_java24_Jakob_Gullberg_LifeCycle_v5</string>
+
+    <string-array name="countries">
+    <item>Sverige</item>
+    <item>Norge</item>
+    <item>Danmark</item>
+    <item>Finland</item>
+    <item>Island</item>
+</string-array>
 </resources>
